@@ -1,1 +1,2 @@
 # Time-series-housing-affordability
+This project analyzes U.S. homeownership trends using time-series forecasting models to understand whether income and savings growth translate into increased homeownership. VAR, ARIMAX, and Prophet models were compared using quarterly data from 1987–2024. Results show that rising income alone does not increase homeownership, suggesting affordability constraints dominate rent-vs-buy decisions.
